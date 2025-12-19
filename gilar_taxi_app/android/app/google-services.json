@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66473112198",
+    "project_id": "gilar-texi-app",
+    "storage_bucket": "gilar-texi-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66473112198:android:440328c25a582d4d9f1707",
+        "android_client_info": {
+          "package_name": "com.example.gilar_taxi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDberyBxO2_hALHj1qERo6O8wpiZO1WJbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

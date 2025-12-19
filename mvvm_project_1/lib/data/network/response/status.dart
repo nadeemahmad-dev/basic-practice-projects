@@ -1,0 +1,1 @@
+enum Status {Loding , COMPLETED, ERROR}

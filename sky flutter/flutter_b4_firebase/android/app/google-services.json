@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "255316719431",
+    "project_id": "flutter-b4-17f33",
+    "storage_bucket": "flutter-b4-17f33.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255316719431:android:e7c5e7149414ac3125be62",
+        "android_client_info": {
+          "package_name": "com.example.flutter_b4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF4OFrVZCUEf9vZyYgtJE2qV0vhWwQPp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255316719431:android:add98ebe902dc97d25be62",
+        "android_client_info": {
+          "package_name": "com.example.flutter_b4_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF4OFrVZCUEf9vZyYgtJE2qV0vhWwQPp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255316719431:android:38bf8a28baad16f625be62",
+        "android_client_info": {
+          "package_name": "com.example.taxi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF4OFrVZCUEf9vZyYgtJE2qV0vhWwQPp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

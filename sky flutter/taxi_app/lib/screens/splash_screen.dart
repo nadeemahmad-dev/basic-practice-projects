@@ -1,0 +1,55 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:taxi_app/screens/onboard/onboard_view.dart';
+
+class SplashScreen extends StatefulWidget {
+  const SplashScreen({super.key});
+
+  @override
+  State<SplashScreen> createState() => _SplashScreenState();
+}
+
+class _SplashScreenState extends State<SplashScreen> {
+  @override
+  void initState() {
+    Timer((Duration(seconds: 4)), (){
+      Navigator.push(context, MaterialPageRoute(builder: (context) => OnBoardScreen(),));
+
+    });
+    
+    // TODO: implement initState
+    super.initState();
+  }
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      color: Colors.white,
+      child: Column(
+       crossAxisAlignment: CrossAxisAlignment.center,
+       mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Image.asset('assets/images/logo.png',height: 40,),
+          const SizedBox(height: 10,),
+          RichText(text: const TextSpan(
+            children: [
+              TextSpan(
+                text: 'Be your own',
+      
+                style: TextStyle(color: Colors.black,fontSize: 15),
+                
+              ),
+              TextSpan(
+                
+                text: ' Concierge.',
+                style: TextStyle(color: Color.fromARGB(255, 240, 20, 4),
+                fontSize: 15,
+                fontWeight: FontWeight.bold)
+              )
+            ]
+          )),
+        ]
+      ),
+    );
+  }
+}
